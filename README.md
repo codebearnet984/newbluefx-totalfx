@@ -74,3 +74,4 @@ Integrated GPUs can render most filters at reduced preview resolution, but some 
 NewBlueFX and TotalFX are trademarks of their respective owner. Windows is a trademark of Microsoft Corporation. Plugin host support and editor compatibility depend on the third-party application in use.
 
 <!-- m:9480527454 -->
+
